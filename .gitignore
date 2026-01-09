@@ -1,0 +1,26 @@
+# Windows设备文件
+nul
+CON
+PRN
+AUX
+CLOCK$
+NUL
+COM*
+LPT*
+
+# 嵌套的git仓库
+Skill_Seekers/
+anthropics-skills-repo/
+marketing-skills-temp/
+n8n-skills/
+notebooklm-temp/
+
+# 备份文件
+backup/
+
+# Node modules
+node_modules/
+local/node_modules/
+
+# 敏感配置
+*.log
